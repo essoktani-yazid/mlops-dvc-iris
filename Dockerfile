@@ -1,5 +1,7 @@
 FROM python:3.11-slim
 
+LABEL org.opencontainers.image.source="https://github.com/essoktani-yazid/mlops-dvc-iris"
+
 # git : utile si l'on construit l'image avec le dépôt ;
 # ici .git est exclu et DVC tourne en mode no_scm
 RUN apt-get update && apt-get install -y --no-install-recommends git \
