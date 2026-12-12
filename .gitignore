@@ -13,3 +13,5 @@ reports/
 
 # Fichier d'identifiants pour docker run --env-file (jamais versionné)
 b2.env
+dvc_plots/
+dvc_plots/
